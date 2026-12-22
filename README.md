@@ -1,3 +1,66 @@
+Ai_สร้างตัวเลข 4 (Automatic Number-Generating AI for Thai & English)
+
+A lightweight, deterministic language AI model powered by automatic 32-dimensional numerical encoding. Designed to train and interact in both Thai and English, running efficiently on standard CPUs and mobile devices.
+
+Key Features
+
+• Zero Heavy Dependencies: Does not require numpy or matrix multiplication.
+• Deterministic: Generates consistent results without randomness.
+• CPU & Mobile Friendly: Lightweight architecture ideal for mobile CPUs and further development.
+
+Required Files
+
+Ensure all of the following files are placed in the same directory:
+1. Ai_สร้างตัวเลข4.py (Main script)
+2. pylator.py (Helper library)
+3. thai_words.txt (Vocabulary list)
+
+Usage
+
+1. Training
+Prepare a corpus file (e.g., corpus_th.txt) formatted as "question|answer" per line or plain sentences:
+bash
+# Continue training from existing brain
+python Ai_สร้างตัวเลข4.py train --corpus corpus_th.txt
+
+# Recalculate numbers from scratch (keeping existing word codes)
+python Ai_สร้างตัวเลข4.py train --corpus corpus_th.txt --fresh
+ใช้โค้ดอย่างระมัดระวัง
+2. Chat & Text Generation
+bash
+# Interactive chat mode
+python Ai_สร้างตัวเลข4.py chat
+
+# Generate text from a prompt
+python Ai_สร้างตัวเลข4.py generate --text "สวัสดี"
+ใช้โค้ดอย่างระมัดระวัง
+3. Evaluation & Utilities
+bash
+python Ai_สร้างตัวเลข4.py eval
+python Ai_สร้างตัวเลข4.py info
+python Ai_สร้างตัวเลข4.py selftest
+
+# Migrate from an older database version
+python Ai_สร้างตัวเลข4.py migrate --old brain_v2_old.db --out corpus_th.txt
+ใช้โค้ดอย่างระมัดระวัง
+
+คู่มือภาษาไทย (Thai Documentation)
+
+โมเดล AI ประมวลผลภาษาที่ทำงานด้วยระบบการสร้างและคำนวณรหัสตัวเลขอัตโนมัติ (32 มิติ) รองรับการเทรนและโต้ตอบทั้ง ภาษาไทยและภาษาอังกฤษ ออกแบบมาให้ทำงานได้อย่างรวดเร็วบน CPU ทั่วไปและอุปกรณ์พกพา
+
+จุดเด่นของระบบ
+
+• ไม่ต้องพึ่งพาไลบรารีหนัก: ไม่ใช้ numpy และไม่ใช้การคูณเมทริกซ์ (ใช้การคำนวณพื้นฐานที่เบาและเร็ว)
+• ทำงานแบบกำหนดค่าได้ (Deterministic): ไม่ใช้การสุ่มคำตอบ
+• รันบน CPU ได้ทันที: เหมาะสำหรับนำไปพัฒนาต่อหรือใช้งานบนมือถือและคอมพิวเตอร์ทั่วไป
+
+ไฟล์ที่ต้องมีในโฟลเดอร์เดียวกัน
+
+1. Ai_สร้างตัวเลข4.py (ไฟล์โปรแกรมหลัก)
+2. pylator.py (ไลบรารีเสริม)
+3. thai_words.txt (คลังคำศัพท์)
+
+
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
